@@ -11,7 +11,7 @@
     "whatsapp": "249118653615",
     "phoneDisplay": "0118653615",
     "email": "",
-    "facebook": "",
+    "facebook": "https://www.facebook.com/share/1ADXKMfdwf/",
     "currency": "ج.س",
     "defaultMessage": "مرحباً INFINITE DESIGN، أرغب في الاستفسار عن خدماتكم."
   },
@@ -96,12 +96,12 @@
     "btn": "عرض المشروع",
     "items": [
       {
-        "title": "لوميير كافيه",
-        "chip": "هوية ومنيو رقمي",
+        "title": "جلاكسي ساندوتش",
+        "chip": "هوية و منيو الكتروني",
         "desc": "لوقو وهوية متكاملة مع منيو رقمي بصور كبيرة وتصنيفات سريعة، يُفتح بمسح رمز QR.",
         "mock": "phone",
-        "img": "",
-        "url": "",
+        "img": "images/mx20zlwj7s1j.jpg",
+        "url": "https://inf-dz.github.io/galaxy-/",
         "c1": "#F2A541",
         "c2": "#EF6F5E"
       },
