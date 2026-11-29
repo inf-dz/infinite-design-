@@ -12,7 +12,7 @@
     "phoneDisplay": "0118653615",
     "email": "",
     "facebook": "",
-    "currency": "ر.س",
+    "currency": "ج.س",
     "defaultMessage": "مرحباً INFINITE DESIGN، أرغب في الاستفسار عن خدماتكم."
   },
   "hero": {
@@ -141,8 +141,8 @@
     "title": "الفرق يظهر من أول نظرة.",
     "lead": "اسحب الفاصل لترى منيو مطعم قبل التصميم وبعده. الأصناف نفسها، لكن بترتيب وهوية تجعل الاختيار أسهل.",
     "btn": "صمّم منيو مشروعي",
-    "beforeImg": "",
-    "afterImg": ""
+    "beforeImg": "images/mx1zlb9ir018.jpg",
+    "afterImg": "images/mx1zm4ap15e3.jpg"
   },
   "packages": {
     "title": "باقات واضحة تناسب حجم مشروعك.",
